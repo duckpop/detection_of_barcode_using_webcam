@@ -5,16 +5,31 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2bd00c8b-c66d-42ec-9b2a-122023373de6" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/detection_of_barcode_using_webcam.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/yolov5/dataset/README.dataset.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/yolov5/dataset/README.roboflow.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/F1_curve.png" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/F1_curve.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PR_curve.png" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/PR_curve.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/P_curve.png" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/P_curve.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/R_curve.png" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/R_curve.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/barcode_reader.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/barcode_reader.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/confusion_matrix.png" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/confusion_matrix.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/src/data.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labels.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/labels.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/model.pt" beforeDir="false" afterPath="$PROJECT_DIR$/models/model.pt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/model_trining.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/model_trining.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/temp.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/temp.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/val_batch0_labels.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/val_batch0_labels.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/val_batch0_pred.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/val_batch0_pred.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/val_batch1_labels.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/val_batch1_labels.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/val_batch1_pred.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/outputs/val_batch1_pred.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yolov5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/yolov5s.pt" beforeDir="false" afterPath="$PROJECT_DIR$/models/yolov5s.pt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +46,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "MartinJanev"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/duckpop/detection_of_barcode_using_webcam.git",
+    "accountId": "a95040f0-035b-4db4-9d5c-9b91a0b8c0f2"
+  }
+}]]></component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
@@ -41,30 +68,29 @@
   &quot;associatedIndex&quot;: 1
 }</component>
   <component name="ProjectId" id="33sdmC2h2KFCTxLN0y9QwjgUQKf" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.auto_label.executor&quot;: &quot;Run&quot;,
-    &quot;Python.barcode_reader.executor&quot;: &quot;Run&quot;,
-    &quot;Python.model_trining.executor&quot;: &quot;Run&quot;,
-    &quot;Python.temp.executor&quot;: &quot;Run&quot;,
-    &quot;Python.train.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/blaze/PycharmProjects/detection_of_barcode_using_webcam&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.auto_label.executor": "Run",
+    "Python.barcode_reader.executor": "Run",
+    "Python.model_trining.executor": "Run",
+    "Python.temp.executor": "Run",
+    "Python.train.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "martin__branch",
+    "last_opened_file_path": "C:/Users/blaze/PycharmProjects/detection_of_barcode_using_webcam",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\blaze\PycharmProjects\detection_of_barcode_using_webcam" />

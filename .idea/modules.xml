@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/detection_of_barcode_using_webcam.iml" filepath="$PROJECT_DIR$/.idea/detection_of_barcode_using_webcam.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/detection_of_barcode_using_webcam_B.iml" filepath="$PROJECT_DIR$/.idea/detection_of_barcode_using_webcam_B.iml" />
     </modules>
   </component>
 </project>
